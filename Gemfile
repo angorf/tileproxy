@@ -1,6 +1,6 @@
 source 'https://rubygems.org'
 
-gem 'puma', '~> 7.2.1'
+gem 'puma', '~> 7.2.3'
 gem 'rack', '~> 3.1.24'
 gem 'rackup', '~> 2.2.1'
 
